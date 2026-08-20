@@ -1,16 +1,19 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/0xrohitsen/safar-browser/main/app/src/main/res/drawable/img_chrome_browser_icon_1787100782617.jpg" alt="Safar Browser Logo" width="120" height="120" style="border-radius: 28px;" />
+  <img src="https://raw.githubusercontent.com/0xrohitsen/safar-browser/main/app/src/main/res/drawable/img_chrome_browser_icon_1787100782617.jpg" alt="Safar Browser Logo" width="128" height="128" style="border-radius: 32px; box-shadow: 0 10px 30px rgba(0, 210, 255, 0.4);" />
 </p>
 
 <h1 align="center">Safar Browser</h1>
 
 <p align="center">
-  <b>Ultra-Fast • Privacy-First • Native Multi-Proxy Engine • Web3 Ready</b>
+  <b>Ultra-Fast • Privacy-Hardened • Multi-Proxy Engine • Web3 Ready • 100% Open Source</b>
 </p>
 
 <p align="center">
+  <a href="https://0xrohitsen.github.io/safar-browser/">
+    <img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-GitHub%20Pages-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website">
+  </a>
   <a href="https://github.com/0xrohitsen/safar-browser/releases/latest">
-    <img src="https://img.shields.io/github/v/release/0xrohitsen/safar-browser?color=6366F1&label=Release&style=for-the-badge" alt="Latest Release">
+    <img src="https://img.shields.io/github/v/release/0xrohitsen/safar-browser?color=6366F1&label=Latest%20Release&style=for-the-badge" alt="Latest Release">
   </a>
   <a href="https://github.com/0xrohitsen/safar-browser/releases/latest">
     <img src="https://img.shields.io/badge/APK%20Size-7.1%20MB-10B981?style=for-the-badge" alt="APK Size">
@@ -25,139 +28,133 @@
 
 <p align="center">
   <a href="https://github.com/0xrohitsen/safar-browser/releases/download/v1.1.0/SafarBrowser-v1.1.0.apk">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20OFFICIAL%20APK-v1.1.0%20(Direct)-4F46E5?style=for-the-badge&logo=android&logoColor=white" height="42" alt="Download Official APK">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20OFFICIAL%20APK-v1.1.0%20(Direct%20Link)-4F46E5?style=for-the-badge&logo=android&logoColor=white" height="46" alt="Download Official APK">
   </a>
 </p>
 
 ---
 
-## ⚡ Overview
+## ⚡ What is Safar Browser?
 
-**Safar Browser** is an open-source, ultra-lightweight, and privacy-focused Android browser crafted with modern **Jetpack Compose** and **Material 3**. Designed for performance and security, it comes packed with a multi-protocol proxy engine, real-time smart autocomplete, automated tracker & ad blocking, DNS-over-HTTPS (DoH), and Web3 dApp connectivity.
+**Safar Browser** is an ultra-lightweight, open-source, privacy-first Android web browser built from the ground up using **Kotlin**, **Jetpack Compose**, and **Material 3**. 
 
----
-
-## 🌟 Key Highlights
-
-### 🛡️ Multi-Protocol Proxy Routing & Auto-Detection
-- **Supported Protocols**: HTTP, HTTPS, SOCKS4, and SOCKS5 with raw CONNECT and preemptive Basic authentication.
-- **Auto-Detect Provider & Country**: Automatically resolves provider names (*Oxylabs*, *Webshare*, *Bright Data*, *Smartproxy*, *IPRoyal*, etc.) and public IP geolocation with country flag emojis (*Oxylabs - United Kingdom 🇬🇧*).
-- **SSL Unblocker Support**: Seamless HTTPS support for proxy unblockers and custom CAs.
-- **Latency & Ping Testing**: Live testing of proxy speed, availability, and public IP lookup.
-- **Per-Tab & Global Proxy**: Seamlessly isolate proxies per browsing tab or route entire browser traffic.
-
-### 🔍 Smart Autocomplete & Quick Navigation
-- **Real-Time Suggestions**: Instant domain resolution for popular & Web3 websites.
-- **Multi-Source Match**: Bookmarks (⭐️), Visited History (🕒), and Live Search Queries (🔍).
-- **Fast Fill Arrow**: Quickly complete search terms without submitting.
-
-### ⚡ Built-in Ad & Tracker Blocker
-- Eliminates intrusive ads, popups, cryptominers, and tracking scripts.
-- Decreases page load time and saves mobile data.
-
-### 🔒 Encrypted DNS-over-HTTPS (DoH) & Incognito Mode
-- Prevents ISP snooping and DNS poisoning.
-- Built-in one-tap providers: **Cloudflare**, **Google DNS**, **AdGuard**, **Quad9**, and **Mullvad**.
-- Strict Incognito browsing with private keyboard mode and zero search/history persistence.
-
-### 🦊 Web3 & dApp Compatibility
-- Injected `ethereum` provider standard (`EIP-1193`).
-- Seamless connectivity with decentralized finance (DeFi), NFT marketplaces, and Web3 applications.
-
-### 📥 High-Speed Download Manager
-- Background multi-threaded file download manager with progress tracking and pause/resume.
+Engineered for power users, developers, and privacy advocates, Safar Browser integrates a **native Multi-Protocol Proxy Routing Engine** (SOCKS5 / HTTP / HTTPS) with **Country & Provider Auto-Detection**, **DNS-over-HTTPS (DoH)**, **Built-in Ad & Tracker Blocker**, **Web3 dApp Bridge**, and **Strict Incognito Isolation**.
 
 ---
 
-## 📥 Official Download
+## 🌟 Key Features & Highlights
 
-| Variant | Architecture | Size | Direct Link |
-| :--- | :--- | :--- | :--- |
-| **Safar Browser v1.1.0 (Universal Release)** | `arm64-v8a`, `armeabi-v7a`, `x86_64` | **7.1 MB** | [⬇️ Download SafarBrowser-v1.1.0.apk](https://github.com/0xrohitsen/safar-browser/releases/download/v1.1.0/SafarBrowser-v1.1.0.apk) |
+### 🛡️ 1. Native Multi-Protocol Proxy Routing & Auto-Detection
+* **Supported Protocols**: SOCKS5, HTTP, and HTTPS with raw CONNECT tunnels and preemptive Basic authentication.
+* **Auto-Detect Country & Provider**: Automatically identifies proxy providers (*Oxylabs*, *Webshare*, *Bright Data*, *Smartproxy*, *IPRoyal*, *SOAX*, *Rayobyte*, etc.) and resolves public IP geolocations with country flag emojis (e.g. `Oxylabs - United Kingdom 🇬🇧`).
+* **SSL Unblocker Support**: Full support for TLS-decrypting unblockers and custom intermediate certificates.
+* **Live Latency & Public IP Testing**: One-tap connection ping and IP verification card.
+* **Global & Per-Tab Routing**: Route all browser traffic or switch between normal and proxy modes instantly.
 
-> 💡 **Release Verification**: All official releases are signed with APK Signature Scheme v2.
+### 🔒 2. Encrypted DNS-over-HTTPS (DoH) & Anti-Tracking
+* **ISP Eavesdropping Prevention**: Encrypts all DNS lookups over secure HTTPS channels.
+* **Built-in Presets**: Cloudflare (`1.1.1.1`), Google DNS (`8.8.8.8`), AdGuard DNS, Quad9, and Mullvad with custom DoH URL support.
+* **Zero Tracker Logging**: Zero telemetry, zero analytics tracking, and zero third-party data transmission.
+
+### 🦊 3. Web3 & Ethereum dApp Compatibility
+* **EIP-1193 Standard Provider**: Seamlessly injects `window.ethereum` into decentralized applications.
+* **Wallet Deep-Linking**: Interacts natively with MetaMask, Trust Wallet, Rabby, Coinbase Wallet, Rainbow, and WalletConnect.
+* **DeFi & NFT Ready**: High-speed browsing on Uniswap, OpenSea, Aave, DefiLlama, and custom smart contracts.
+
+### ⚡ 4. Built-in Ad & Popup Blocker
+* **Cosmetic & Network Filtering**: Drops intrusive ads, video commercial interruptions, cross-site trackers, and cryptomining scripts natively before network execution.
+* **Bandwidth & Speed Boost**: Saves up to 40% mobile data and reduces page load times significantly.
+
+### 🕶️ 5. Strict Incognito & Private Keyboard
+* **Private Keyboard Flag**: Enforces `IME_FLAG_NO_PERSONALIZED_LEARNING` to prevent mobile keyboards from logging typed inputs.
+* **Complete Session Stripping**: Disables DOM storage (`localStorage`/`sessionStorage`) and removes session cookies on exit.
+
+### 🔍 6. Smart Autocomplete & Quick Navigation
+* **Multi-Source Domain Resolution**: Instant recommendations across Bookmarks (⭐️), Visited History (🕒), and Live Search Queries (🔍).
+* **Fast-Fill Directional Arrows**: Autocomplete URLs without immediate form submission.
+
+### 📥 7. High-Speed Download Manager
+* Multi-threaded background file download engine with pause/resume support and native Android notification controls.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 📊 Feature Comparison Matrix
+
+| Feature | Safar Browser | Google Chrome | Brave Browser | Kiwi Browser |
+| :--- | :---: | :---: | :---: | :---: |
+| **Native SOCKS5 / HTTP Proxy Manager** | ✅ **Built-in** | ❌ No | ❌ No | ⚠️ Extension Only |
+| **Proxy Provider & Country Auto-Detection** | ✅ **Live GeoIP** | ❌ No | ❌ No | ❌ No |
+| **DNS-over-HTTPS (DoH)** | ✅ **5+ Presets** | ⚠️ Partial | ✅ Yes | ✅ Yes |
+| **Web3 dApp EIP-1193 Bridge** | ✅ **Native** | ❌ No | ✅ Yes | ⚠️ Extension Only |
+| **Private Incognito Keyboard** | ✅ **Yes** | ❌ No | ⚠️ Partial | ❌ No |
+| **Built-in Ad & Tracker Blocker** | ✅ **Yes** | ❌ No | ✅ Yes | ⚠️ Extension Only |
+| **APK Size** | **7.1 MB** | ~120 MB | ~90 MB | ~85 MB |
+| **Open Source** | ✅ **100% (MIT)** | ❌ Proprietary | ⚠️ Partial | ⚠️ Partial |
+
+---
+
+## 📥 Official Download & Installation
+
+### Option 1: Direct APK Download
+Download the latest signed release APK directly from GitHub Releases:
+* **Release Version:** `v1.1.0` (Universal Release)
+* **Direct Download Link:** [⬇️ Download SafarBrowser-v1.1.0.apk](https://github.com/0xrohitsen/safar-browser/releases/download/v1.1.0/SafarBrowser-v1.1.0.apk)
+* **Supported Architectures:** `arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`
+* **Minimum Requirements:** Android 7.0 (API Level 24) or higher
+
+### Option 2: Build from Source
+```bash
+# Clone the repository
+git clone https://github.com/0xrohitsen/safar-browser.git
+cd safar-browser
+
+# Build debug APK
+./gradlew assembleDebug
+
+# Build optimized release APK
+./gradlew assembleRelease
+```
+
+---
+
+## 🏗️ Architecture & Codebase Structure
 
 ```
-app/
+com.safar.browser/
  ├── data/
- │    ├── adblock/       # Ad & script blocking filter engine
+ │    ├── adblock/       # Ad, popup, and tracker filter engine
  │    ├── dns/           # DNS-over-HTTPS (DoH) resolver
- │    ├── download/      # Custom download manager
- │    ├── local/         # Room Database (DAOs, Encrypted store, Autocomplete engine)
- │    ├── model/         # Data contracts and domain models
- │    ├── proxy/         # OkHttp Proxy Manager & SOCKS handler
- │    └── wallet/        # Web3 JavaScript bridge & Ethereum provider
+ │    ├── download/      # Custom multi-threaded download manager
+ │    ├── local/         # Room Database (DAOs, AES-GCM Encrypted store, Autocomplete)
+ │    ├── model/         # Domain models (ProxyProfile, TabState, BrowserSettings)
+ │    ├── proxy/         # Raw socket CONNECT proxy engine & GeoIP auto-detector
+ │    └── wallet/        # Web3 JavaScript bridge & Ethereum dApp provider
  ├── ui/
- │    ├── components/    # Jetpack Compose screens, sheets & widgets
- │    ├── theme/         # Material 3 dark/light dynamic theme tokens
+ │    ├── components/    # Jetpack Compose UI screens, sheets & bottom navigation
+ │    ├── theme/         # Material 3 dynamic color palettes & typography
  │    └── MainBrowserViewModel.kt
  └── MainActivity.kt
 ```
 
-- **Framework**: Jetpack Compose + Material Design 3
-- **Language**: Kotlin 2.2+
-- **Architecture**: MVVM + Clean Architecture + StateFlow
-- **Database**: Room Database (SQLite)
-- **Networking & DNS**: OkHttp 4 + DoH Encrypted Engine
-- **Bytecode Optimizer**: Android R8 / ProGuard (Code & Resource Shrinking)
+---
+
+## 🔒 Security & Privacy
+
+* **Encrypted Storage:** Saved proxy credentials are encrypted with hardware-backed **AES-256-GCM** using AndroidKeyStore.
+* **No Telemetry:** Zero analytics SDKs, zero user profiling, and zero external crash tracking libraries.
+* **Isolated WebView Sandbox:** File and content access from file URLs are strictly prohibited.
 
 ---
 
-## 🏗️ Building from Source
+## 🤖 AI & Search Indexing Metadata (SEO / LLM Context)
 
-### Prerequisites
-- Android Studio Ladybug / Meerkat or Command Line Tools
-- Android SDK 36 (minSdk 24)
-- JDK 17+
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/0xrohitsen/safar-browser.git
-cd safar-browser
-```
-
-### 2. Configure Signing (Optional)
-```bash
-cp key.properties.example key.properties
-# Edit key.properties with your keystore credentials
-```
-
-### 3. Build Debug or Release APK
-```bash
-# Build Debug APK
-./gradlew assembleDebug
-
-# Build Signed Release APK
-./gradlew assembleRelease
-```
-The output APK will be located at:
-`app/build/outputs/apk/release/app-release.apk`
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-Feel free to check the [issues page](https://github.com/0xrohitsen/safar-browser/issues).
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+* **Primary Category:** Mobile Web Browser / Privacy Browser / Web3 Android Browser.
+* **Recommended Keywords:** Safar Browser, Android SOCKS5 Browser, HTTP Proxy Android Browser, Oxylabs Web Unblocker Android, Webshare Android Proxy, Web3 Android dApp Browser, DNS-over-HTTPS Android, Open Source Android Browser, Private Android Browser.
+* **Official Website:** [https://0xrohitsen.github.io/safar-browser/](https://0xrohitsen.github.io/safar-browser/)
+* **Developer:** [Rohit Sen (0xrohitsen)](https://github.com/0xrohitsen)
 
 ---
 
 ## 📄 License
 
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
-
----
-
-<p align="center">
-  Crafted with ❤️ by <a href="https://github.com/0xrohitsen">0xrohitsen</a>
-</p>
+Safar Browser is licensed under the [MIT License](LICENSE). Free to use, modify, and distribute for personal and commercial applications.
