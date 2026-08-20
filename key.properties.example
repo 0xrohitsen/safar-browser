@@ -1,0 +1,8 @@
+# Safar Browser Release Signing Template
+# Copy this file to 'key.properties' and fill in your keystore details.
+# 'key.properties' and '*.jks' files are git-ignored for security.
+
+storeFile=/path/to/your/release-keystore.jks
+storePassword=your_keystore_password
+keyAlias=your_key_alias
+keyPassword=your_key_password
